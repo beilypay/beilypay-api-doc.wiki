@@ -79,7 +79,7 @@ Welcome to the beilypay-api-doc wiki!
 | accountOwner | 账户持有者姓名 | true | string |
 | accountType | 收款账户类型 Card: 代付到银行卡 | true | string |
 | address | 收款人地址 | true | string |
-| appId | 应用id | true | integer(int32) |
+| appId | 应用id | true | long |
 | bankCode | 账户类型为Card,对应的银行编码 | true | string |
 | email | 收款人邮箱 | true | string |
 | ifsc | 账户类型为Card,分行的IFSC代码 | true | string |
@@ -127,7 +127,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | 类型 |
 | --- | --- | --- |
-| appId | 应用id | integer(int32) |
+| appId | 应用id | long |
 | merchantId | 商户id | integer(int32) |
 | outOrderNo | 商户订单号 | string |
 | payAmount | 代付金额, 整数 单位分 | integer(int32) |
@@ -158,7 +158,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | 类型 |
 | --- | --- | --- |
-| appId | 应用id | integer(int32) |
+| appId | 应用id | long |
 | merchantId | 商户id | integer(int32) |
 | outOrderNo | 商户订单号 | string |
 | payAmount | 代付金额, 整数 单位分 | integer(int32) |
@@ -204,7 +204,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | in | 是否必须 | 数据类型 |
 | --- | --- | --- | --- | --- |
-| appId | 应用id | body | true | integer(int32) |
+| appId | 应用id | body | true | long |
 | merchantId | 商户id | body | true | integer(int32) |
 | sign | 数据签名 | body | true | string |
 | orderNo | 交易号 | body | true | string |
@@ -245,7 +245,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | 类型 |
 | --- | --- | --- |
-| appId | 应用id | integer(int32) |
+| appId | 应用id | long |
 | merchantId | 商户id | integer(int32) |
 | outOrderNo | 商户订单号 | string |
 | payAmount | 代付金额, 整数 单位分 | integer(int32) |
@@ -298,7 +298,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | in | 是否必须 | 数据类型 |
 | --- | --- | --- | --- | --- |
-| appId | 应用id | body | true | integer(int32) |
+| appId | 应用id | body | true | long |
 | email |  | body | true | string |
 | frontCallback | 前端支付成功跳转地址 | body | true | string |
 | merchantId | 商户id | body | true | integer(int32) |
@@ -414,7 +414,7 @@ Welcome to the beilypay-api-doc wiki!
 
 | 参数名称 | 参数说明 | 是否必须 | 数据类型 |
 | --- | --- | --- | --- |
-| appId | 应用id | true | integer(int32) |
+| appId | 应用id | true | long |
 | merchantId | 商户id | true | integer(int32) |
 | sign | 数据签名 | true | string |
 | orderNo | 交易号 | true | string |
